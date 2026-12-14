@@ -37,7 +37,7 @@ pipeline {
         stage('4. Check Docker Registry') {
             steps {
                 echo 'Checking local Docker Registry...'
-                bat 'curl.exe --fail http://localhost:5000/v2/'
+                bat 'curl.exe --fail http://localhost:5001/v2/'
             }
         }
 
