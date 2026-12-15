@@ -1,0 +1,7 @@
+docker run -d -p 5001:5000 --restart=always --name local-registry registry:2
+
+  curl http://localhost:5001/v2/_catalog
+
+curl http://localhost:5001/v2/abh-app/tags/list
+
+docker pull localhost:5001/abh-app:4
